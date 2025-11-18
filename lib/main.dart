@@ -27,21 +27,20 @@ class _MyWidgetState extends State<MyWidget> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  ElevatedButton(onPressed: (){
-                setState(() {
-                  compteur++;
-                });
-              }, child: Text("Incrementation"),),
-              ElevatedButton(onPressed: (){
-                setState(() {
-                  compteur=0;
-                });
-              }, child: Text("Reinitialiser"),),
-              ElevatedButton(onPressed: (){
-                setState(() {
-                  compteur--;
-                });
-              }, child: Text("Décrementer"),),
+                  IconButton(onPressed:() {
+                  setState(() {
+                    compteur ++;
+                  }); }  , icon: Icon(Icons.add),),
+              IconButton(onPressed:() {
+                  setState(() {
+                    compteur =0;
+                  }); }  , icon: Icon(Icons.refresh),),
+              IconButton(onPressed:() {
+                  setState(() {
+                    compteur --;
+                  }); }  , icon: Icon(Icons.remove),),
+              
+
                 ],
 
               ),
